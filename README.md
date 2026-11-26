@@ -47,7 +47,7 @@ Aplicação de controle de orçamento pessoal com cálculos de despesas, atualiz
 
 **Stack:** HTML5, CSS3 e JavaScript puro.
 
-**[Ver repositório](https://github.com/recastig/expense-tracker)**
+**[ Acessar aplicação](https://recastig.github.io/expense-tracker/)** · [Repositório](https://github.com/recastig/expense-tracker)
 
 ## Sobre mim
 
