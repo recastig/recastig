@@ -1,6 +1,6 @@
 <div align="center">
 
-# 👋 Muito prazer, sou o Renan Castiglioni!
+# 👋 Muito prazer, sou Renan Castiglioni!
 
 **Desenvolvedor Full Stack | React • JavaScript • Node.js • MongoDB**
 
